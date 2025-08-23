@@ -4,6 +4,7 @@ import random
 WAIT_SECOND = 1
 consume_fast = False
 
+
 async def producer(queue: Queue):
     while True:
         delay = random.randint(250, 1500) / 1000

@@ -1,4 +1,4 @@
-from asyncio import gather, run, sleep
+from asyncio import run, sleep
 import random
 
 async def failing_function():
@@ -11,7 +11,7 @@ async def main():
     try:
         await failing_function()
     except RuntimeError as e:
-        print(f"The error catched is: " + str(e))
+        print(f"The error catched is: {str(e)}")
 
 if __name__ == "__main__":
     run(main())
