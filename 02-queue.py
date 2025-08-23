@@ -14,6 +14,7 @@ async def producer(queue: Queue):
 
 
 async def consumer(queue: Queue):
+    global consume_fast
     while True:
         queue_size = queue.qsize()
         if queue_size > 5:
